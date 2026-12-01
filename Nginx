@@ -91,3 +91,16 @@ docker run -d --name admin-setting-fe --network neia-bridge-network -p 8092:8092
 
 sleep 5
 docker run -d --name neia-ecgc-be --network neia-bridge-network -p 8089:8089 -e TZ=Asia/Kolkata -e spring.profiles.active=sit docker-neia.ecgcindia.com:443/neia-ecgc-be.jar:R1.0.1_184
+
+
+
+
+1. Nginx?
+Nginx is a web server that receives requests from users and sends them to the correct application.
+Nginx works like a middleman between users and your application.
+
+2.Reverse Proxy:
+When someone try to visit your website. so the request first goes to reverse proxy. then reverse proxy forward this request one of the backend server and send it back to user.
+
+var/log/nginx/access.log
+var/log/nginx/error.log
