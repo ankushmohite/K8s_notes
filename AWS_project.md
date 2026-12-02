@@ -10,9 +10,10 @@ We use security groups to control communication between the Load Balancer, ECS a
 When a user accesses our website, the request first goes to Route 53. So, Route 53 forwards this request to CloudFront.
 
 CloudFront checks whether the requested content is available in the cache. If the content is available, then CloudFront returns it directly to the user.
-
 If the content is not available in the cache, CloudFront forwards the request to the Application Load Balancer.
 
 Then, ALB forwards the request to ECS.
 
 ECS processes the request and sends the response back to the user through the Load Balancer.
+
+User --> Route 53 --> CloudFront --> AWS WAF --> Application Load Balancer --> ECS Fargate --> Response returns to user.
