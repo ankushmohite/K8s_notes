@@ -2,7 +2,7 @@
 # AWS Application Request Flow.
 
 
-In my project, we used AWS ECS Fargate to deploy and run our application containers.
+In my project, we used AWS ECS Fargate to deploy and run application.
 
 Our ECS and RDS are deployed in private subnets, and the Load Balancer is deployed in public subnets.
 We use security groups to control communication between the Load Balancer, ECS and RDS.
